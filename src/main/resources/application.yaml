@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: Claude_Exercise_1_2_TDD
